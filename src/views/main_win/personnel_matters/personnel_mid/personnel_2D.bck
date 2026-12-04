@@ -1,0 +1,317 @@
+<template>
+  <div id="container">
+    <div id="viewDiv">
+
+    </div>
+    <div class="Legend"></div>
+  </div>
+</template>
+  
+<script setup>
+import { ref, onMounted, watch } from "vue";
+import SceneView from "@arcgis/core/views/SceneView";
+import FeatureLayer from "@arcgis/core/layers/FeatureLayer";
+import GraphicsLayer from "@arcgis/core/layers/GraphicsLayer";
+import Graphic from "@arcgis/core/Graphic";
+import Polyline from "@arcgis/core/geometry/Polyline";
+import PictureMarkerSymbol from "@arcgis/core/symbols/PictureMarkerSymbol";
+import WebScene from "@arcgis/core/WebScene";
+import Camera from "@arcgis/core/Camera"
+//加上楼宇名称注释
+var view;
+var clickEventEnabled = ref(false);
+var points = ref([]);
+var popupEnabled = ref(true);
+var webscene = null
+defineExpose({ toggleClickEvent, goToLocation });
+
+function startNewLine() {
+  points.value = [];
+}
+
+function toggleClickEvent() {
+  if (clickEventEnabled.value) {
+    startNewLine();
+  }
+  (clickEventEnabled.value = !clickEventEnabled.value),
+    (popupEnabled.value = !popupEnabled.value);
+}
+
+function goToLocation(lan_lat) {
+  if (view) {
+    view.goTo({
+      center: lan_lat,
+      zoom: 18,
+    }, {
+      duration: 2000,
+      animate: true,
+      easing: "ease-in-out"
+    });
+  }
+
+}
+onMounted(() => {
+
+  const symbol = new PictureMarkerSymbol({
+    url: require("../img/保安.png"),
+    width: "30px", // 图片的宽度
+    height: "30px", // 图片的高度
+  });
+  
+  var marker_personnel = [
+    {
+      "coordinates": [118.3114436, 32.2786128],
+      "data": null
+    },
+    {
+      "coordinates": [118.3073747, 32.2767743],
+      "data": null
+    },
+    {
+      "coordinates": [118.3028907, 32.275341],
+      "data": null
+    },
+    {
+      "coordinates": [118.3025163, 32.2730856],
+      "data": null
+    },
+    {
+      "coordinates": [118.2995773, 32.2739878],
+      "data": null
+    },
+    {
+      "coordinates": [118.3114436, 32.2786128],
+      "data": null
+    },
+    {
+      "coordinates": [118.3036,32.2769],
+      "data": null
+    }
+  ]
+
+  //图形图层
+  const graphicsLayer = new GraphicsLayer({
+    elevationInfo: {
+      mode: "relative-to-ground",
+      offset: 8,
+    },
+  });
+  
+  for (let i = 0; i < marker_personnel.length; i++) {
+    //遍历所有数据
+    marker_personnel[i].data = new Graphic({
+      geometry: {
+        type: "point",
+        longitude: marker_personnel[i].coordinates[0],
+        latitude: marker_personnel[i].coordinates[1]
+      },
+      symbol: symbol,
+    });
+
+    //添加点到图形图层
+    graphicsLayer.add(marker_personnel[i].data)
+  }
+
+
+
+
+
+  webscene = new WebScene({
+    portalItem: {
+      id: "948ccbc412624142b18719095cb7f7c1"
+    }
+  });
+  var camera = new Camera({
+    position: {
+      latitude: 32.27317073274113,
+      longitude: 118.30579218742593,
+      z: 2440.743742783554 // 相机的高度（单位：米）
+    },
+    tilt: 5.228880624691104, // 相机的倾斜角度（单位：度）
+    heading: 358.0610195759908, // 相机的方向（单位：度）
+  });
+
+  view = new SceneView({
+    container: "viewDiv",
+    map: webscene,
+    zoom: 16,
+    camera: camera
+  });
+
+  view.on("click", (event) => {
+    if (clickEventEnabled.value) {
+      points.value.push([event.mapPoint.longitude, event.mapPoint.latitude]);
+      const pointGraphic = new Graphic({
+        geometry: {
+          type: "point",
+          longitude: event.mapPoint.longitude,
+          latitude: event.mapPoint.latitude,
+        },
+        symbol: {
+          type: "simple-marker",
+          color: [51, 102, 255],
+          size: "2px",
+        },
+      });
+      graphicsLayer.add(pointGraphic);
+      if (points.value.length > 1) {
+        const polyline = new Polyline({
+          paths: [points.value],
+        });
+        const polylineGraphic = new Graphic({
+          geometry: polyline,
+          symbol: {
+            type: "simple-line",
+            color: [0, 0, 204],
+            width: 2.5,
+          },
+        });
+        graphicsLayer.add(polylineGraphic);
+        graphicsLayer.addMany(
+          points.value.map(
+            (point) =>
+              new Graphic({
+                geometry: {
+                  type: "point",
+                  longitude: point[0],
+                  latitude: point[1],
+                },
+                symbol: {
+                  type: "simple-marker",
+                  color: [51, 102, 255],
+                  size: "1px",
+                },
+              })
+          )
+        );
+      }
+    }
+  });
+
+  watch(popupEnabled, (newValue) => {
+    featureLayer4.popupEnabled = newValue;
+  });
+
+  const featureLayer4 = new FeatureLayer({
+    url: "https://services5.arcgis.com/kKPAG1pm99h0bIhK/arcgis/rest/services/地图/FeatureServer/3",
+    popupEnabled: popupEnabled.value,
+    popupTemplate: {
+      title: "{name}",
+      content: [
+        {
+          type: "fields",
+          fieldInfos: [
+            {
+              fieldName: "name",
+              label: "名称",
+            },
+            {
+              fieldName: "people",
+              label: "负责人",
+            },
+            {
+              fieldName: "number",
+              label: "安保人数",
+            },
+          ],
+        },
+      ],
+    },
+  });
+
+  // const featureLayer1 = new FeatureLayer({
+  //   url: "https://services5.arcgis.com/kKPAG1pm99h0bIhK/arcgis/rest/services/地图/FeatureServer/0",
+  // });
+
+  const featureLayer2 = new FeatureLayer({
+    url: "https://services5.arcgis.com/kKPAG1pm99h0bIhK/arcgis/rest/services/地图/FeatureServer/1",
+  });
+
+  const featureLayer3 = new FeatureLayer({
+    url: "https://services5.arcgis.com/kKPAG1pm99h0bIhK/arcgis/rest/services/地图/FeatureServer/2",
+  });
+
+  const presetLine = new Polyline({
+    paths: [
+      [
+        [118.3114436, 32.2786128],
+        [118.3103054, 32.2786586],
+        [118.3100464, 32.2788314],
+        [118.3097943, 32.2789467],
+        [118.3075383, 32.2786816],
+      ],
+      [
+        [118.3071293, 32.2776963],
+        [118.3073747, 32.2767743],
+        [118.3075042, 32.2767282],
+        [118.3087242, 32.276901],
+      ],
+      [
+        [118.3028907, 32.275341],
+        [118.3029375, 32.2749533],
+        [118.302975, 32.2741777],
+        [118.3029188, 32.2739799],
+        [118.3025163, 32.2730856],
+      ],
+      [
+        [118.2995773, 32.2739878],
+        [118.3001015, 32.2733398],
+        [118.3000734, 32.272959],
+        [118.2997458, 32.2719856],
+        [118.2995961, 32.2717244],
+        [118.2996054, 32.2715266],
+        [118.2993714, 32.2715899],
+        [118.2990906, 32.2716769],
+        [118.2987911, 32.2715266],
+        [118.298632, 32.2711704],
+      ],
+      [
+        [118.3014325, 32.2776765],
+        [118.3025706, 32.2772257],
+        [118.3030978, 32.2771194],
+        [118.3031217, 32.2762989],
+        [118.3030858, 32.275524],
+      ],
+    ],
+  });
+
+  const presetLineGraphic = new Graphic({
+    geometry: presetLine,
+    symbol: {
+      type: "simple-line",
+      color: [51, 102, 255],
+      width: 2.5,
+    },
+  });
+
+  webscene.add(featureLayer4);
+  graphicsLayer.add(presetLineGraphic);
+  webscene.add(graphicsLayer);
+  // webscene.add(featureLayer1);
+  webscene.add(featureLayer2);
+  webscene.add(featureLayer3);
+
+
+  view.ui.remove("zoom");
+  view.ui.remove("attribution");
+  view.ui.remove("compass");
+  view.ui.remove("navigation-toggle");
+});
+</script>
+  
+<style scoped lang="less">
+#viewDiv {
+  height: 90vh;
+  width: 100%;
+}
+
+.Legend {
+  position: absolute;
+  bottom: 2vh;
+  right: 1vw;
+  width: 10vw;
+  height: 30vh;
+  background-color: rgba(0, 0, 0, 0);
+  background-image: url(../img/图例.png);
+}
+</style>

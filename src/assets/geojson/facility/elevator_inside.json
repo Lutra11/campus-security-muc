@@ -1,0 +1,201 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "生工楼电梯"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3010790820797,
+                    32.270558061445044
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "土木楼电梯"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31081375848055,
+                    32.27928833527886
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "机械楼电梯"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31031262239384,
+                    32.279577200505614
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "图书馆电梯"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30853361106489,
+                    32.278451436422955
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "宿舍电梯1"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3017911014602,
+                    32.27719768606103
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "宿舍电梯2"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30234523027411,
+                    32.276931065529766
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "宿舍电梯3"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30233231363167,
+                    32.27650218908872
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "宿舍电梯4"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30144792420896,
+                    32.27636532987138
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "宿舍电梯5"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30167114104677,
+                    32.27600426420949
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "行政楼电梯"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30105782184029,
+                    32.272029413414316
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "地信楼电梯"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30119359942859,
+                    32.27155008394121
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "数学楼电梯"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30045812691759,
+                    32.27139287423279
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "信息楼电梯"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30039347569897,
+                    32.27097356148553
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "电梯",
+                "name": "化工楼电梯"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30042929105707,
+                    32.27054651758459
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

@@ -1,0 +1,635 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "4月15日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30096813312235,
+                    32.27179165097941
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车碰撞",
+                "时间": "1月13日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30096014709437,
+                    32.272304830799456
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "6月3日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30212610724527,
+                    32.27254791496465
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车撞人",
+                "时间": "7月14日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30099209120635,
+                    32.273081347378394
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车碰撞",
+                "时间": "8月25日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30230179987109,
+                    32.273047585925596
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "非机动车与机动车碰撞",
+                "时间": "2月4日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30200631681942,
+                    32.27414145058482
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "10月9日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30292179039554,
+                    32.27420051864776
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车撞人",
+                "时间": "7月7日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30271546699669,
+                    32.27358175146058
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "非机动车与机动车碰撞",
+                "时间": "4月7日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30297234329606,
+                    32.27544147098375
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "9月21日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30241594357744,
+                    32.27547306707939
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "非机动车与机动车碰撞",
+                "时间": "4月17日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30305538802975,
+                    32.27638583842524
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车撞人",
+                "时间": "7月24日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30308445368598,
+                    32.276041794919365
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车撞人",
+                "时间": "10月5日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30224570187266,
+                    32.27641041291186
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "4月4日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30376137508125,
+                    32.27557499691106
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车撞人",
+                "时间": "1月28日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30461879250191,
+                    32.2756638780895
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "2月13日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30597783758799,
+                    32.275951815610014
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车撞人",
+                "时间": "9月9日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30633512194612,
+                    32.277024800343625
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车碰撞",
+                "时间": "5月10日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3063652123746,
+                    32.276973918856285
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车撞人",
+                "时间": "8月16日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30630365978578,
+                    32.27763476963656
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "3月22日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30906678048592,
+                    32.27886662711788
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车碰撞",
+                "时间": "4月27日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31037956231353,
+                    32.278603975650796
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车撞人",
+                "时间": "3月25日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30950322308684,
+                    32.277810514326774
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "5月14日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30740355707707,
+                    32.27669672192931
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车碰撞",
+                "时间": "6月7日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30425941218328,
+                    32.275579133927636
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "4月26日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30325834208094,
+                    32.275531937209095
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "非机动车与机动车碰撞",
+                "时间": "7月5日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30240114135734,
+                    32.276176472233814
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车撞人",
+                "时间": "9月7日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30710536166788,
+                    32.277796889457036
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车碰撞",
+                "时间": "5月24日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30869514865998,
+                    32.277703475985945
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车碰撞",
+                "时间": "5月8日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3022481858996,
+                    32.273004527978614
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "6月22日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30096736660988,
+                    32.27127439897684
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "时间": "7月27日",
+                "事件": "非机动车与机动车碰撞"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30939144019192,
+                    32.27891944176483
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "非机动车与机动车碰撞",
+                "时间": "3月14日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30799298820438,
+                    32.27876758235948
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "1月20日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30638756129582,
+                    32.27766987044039
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "2月23日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30604381885951,
+                    32.27632574583373
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车撞人",
+                "时间": "1月28日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30309398115634,
+                    32.27546824884264
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "非机动车与机动车碰撞",
+                "时间": "5月16日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3029615677579,
+                    32.27489523433003
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车撞人",
+                "时间": "6月26日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30553639040556,
+                    32.2778545644654
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "非机动车与机动车碰撞",
+                "时间": "7月1日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31035629099767,
+                    32.27831870910522
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车撞人",
+                "时间": "8月2日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31013671592177,
+                    32.279301089627154
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "9月29日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30222587555596,
+                    32.27243374349874
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车撞人",
+                "时间": "8月5日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30154253153364,
+                    32.27061128542819
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车撞人",
+                "时间": "5月13日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30875366589368,
+                    32.276919396040086
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "机动车撞人",
+                "时间": "6月7日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30722673756065,
+                    32.27709938009774
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车碰撞",
+                "时间": "5月9日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3026000584585,
+                    32.276398652090336
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "事件": "电动车撞人",
+                "时间": "3月15日"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30078433045907,
+                    32.2720942800173
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

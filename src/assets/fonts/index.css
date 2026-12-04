@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'ziku'; 
+    src: url('./字魂正酷超级黑.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'shuzi'; 
+    src: url('./DS_DIGIT.TTF');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'albb'; 
+    src: url('./AlimamaFangYuanTiVF_Thin.woff');
+    font-weight: normal;
+    font-style: normal;
+}

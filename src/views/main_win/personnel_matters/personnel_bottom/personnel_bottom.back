@@ -1,0 +1,331 @@
+<template>
+    <div class="personnel_bottom">
+        <div class="title">每周值班表</div>
+        <div class="menu">
+            <span class="sname">姓名</span>
+            <span class="s7">日</span>
+            <span class="s1">一</span>
+            <span class="s2">二</span>
+            <span class="s3">三</span>
+            <span class="s4">四</span>
+            <span class="s5">五</span>
+            <span class="s6">六</span>
+        </div>
+
+        <div class="select-1">
+            <div class="name">赵强</div>
+            <div class="box">
+                <el-checkbox-group v-model="checkList">
+                    <el-checkbox label="a1">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="a2">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="a3">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="a4">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="a5">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="a6">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="a7">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                </el-checkbox-group>
+            </div>
+        </div>
+        <div class="select-2">
+            <div class="name">张大伟</div>
+            <div class="box">
+                <el-checkbox-group v-model="checkList">
+                    <el-checkbox label="b1">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="b2">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="b3">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="b4">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="b5">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="b6">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="b7">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                </el-checkbox-group>
+            </div>
+        </div>
+        <div class="select-3">
+            <div class="name">李思年</div>
+            <div class="box">
+                <el-checkbox-group v-model="checkList">
+                    <el-checkbox label="c1" size="miedum">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="c2">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="c3">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="c4">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="c5">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="c6">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="c7">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                </el-checkbox-group>
+            </div>
+        </div>
+        <div class="select-4">
+            <div class="name">王建国</div>
+            <div class="box">
+                <el-checkbox-group v-model="checkList">
+                    <el-checkbox label="d1">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="d2">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="d3">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="d4">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="d5">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="d6">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="d7">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                </el-checkbox-group>
+            </div>
+        </div>
+        <div class="select-5">
+            <div class="name">李强</div>
+            <div class="box">
+                <el-checkbox-group v-model="checkList">
+                    <el-checkbox label="e1">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="e2">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="e3">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="e4">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="e5">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="e6">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="e7">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                </el-checkbox-group>
+            </div>
+        </div>
+
+        <div class="select-6">
+            <div class="name">李亮</div>
+            <div class="box">
+                <el-checkbox-group v-model="checkList">
+                    <el-checkbox label="f1">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="f2">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="f3">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="f4">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="f5">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="f6">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                    <el-checkbox label="f7">
+                        <span slot="label"></span>
+                    </el-checkbox>
+                </el-checkbox-group>
+            </div>
+        </div>
+
+
+    </div>
+</template>
+
+<script setup>
+import { ref } from 'vue'
+const checkList = ref([
+    'a1', 'b1', 'c1', 'd1',
+    'a2', 'c2', 'd2', 'e2',
+    'a3', 'f3', 'd3', 'e3',
+    'b4', 'c4', 'd4', 'e4',
+    'b5', 'c5', 'e5', 'f5',
+    'a6', 'b6', 'f6', 'e5',
+    'a7', 'c7', 'd7', 'f7'])
+</script>
+
+<style lang="less" scoped>
+.personnel_bottom {
+    position: relative;
+    width: 46vw;
+    height: 31vh;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url(../img/pulefttop.png);
+    background-size: 46vw 31vh;
+    background-repeat: no-repeat;
+}
+
+.title {
+    position: absolute;
+    font-size: 1.4em;
+    height: 3vh;
+    color: aliceblue;
+    left: 3vw;
+    top: 0.5vh;
+
+}
+
+.menu {
+    position: absolute;
+    top: 4vh;
+    width: 50vw;
+    height: 4vh;
+    font-size: 1.2vw;
+    color: white;
+
+}
+
+.name {
+    position: absolute;
+    left: 2vw;
+    font-size: 1.2em;
+    color: aliceblue;
+}
+
+.box {
+    position: absolute;
+    left: 6vw;
+    top: 0.5vh;
+}
+
+* {
+
+    .select-1,
+    .select-2,
+    .select-3,
+    .select-4,
+    .select-5,
+    .select-6 {
+        position: absolute;
+        width: 50vw;
+        height: 5vh;
+    }
+
+    .select-1 {
+        top: 7vh;
+    }
+
+    .select-2 {
+        top: 11vh;
+    }
+
+    .select-3 {
+        top: 15vh;
+    }
+
+    .select-4 {
+        top: 19vh;
+    }
+
+    .select-5 {
+        top: 23vh;
+    }
+
+    .select-6 {
+        top: 27vh;
+    }
+
+    .el-checkbox {
+        margin-left: 3vw;
+    }
+
+
+
+    .sname,
+    .s7,
+    .s1,
+    .s2,
+    .s3,
+    .s4,
+    .s5,
+    .s6 {
+        position: absolute;
+    }
+
+    .sname {
+        left: 2vw;
+    }
+
+    .s7 {
+        left: 8.8vw;
+    }
+
+    .s1 {
+        left: 14vw;
+    }
+
+    .s2 {
+        left: 20vw;
+    }
+
+    .s3 {
+        left: 25.2vw;
+    }
+
+    .s4 {
+        left: 31vw;
+    }
+
+    .s5 {
+        left: 36.4vw;
+    }
+
+    .s6 {
+        left: 42vw;
+    }
+}
+</style>

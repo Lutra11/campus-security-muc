@@ -1,0 +1,103 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "水位监测仪",
+                "value":"水位：4.59m"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.29953764315212,
+                    32.271864875023994
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "水位监测仪",
+                "value":"水位：“3.45m"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30760654121985,
+                    32.27717416824463
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "风速仪",
+                "value":"风速：1.2m/s"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.29931838789037,
+                    32.27142270723732
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "水位检测仪",
+                "value":"水位：2.55m"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.29590162430179,
+                    32.27026877306393
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "水位监测仪",
+                "value":"水位：2.65m"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30333356477485,
+                    32.27562390273118
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "空气质量监测仪",
+                "value":"空气质量：良"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30651961555787,
+                    32.27612078710487
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "雨量计",
+                "value":"雨量：0mm/h"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30737845687236,
+                    32.2792189567744
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

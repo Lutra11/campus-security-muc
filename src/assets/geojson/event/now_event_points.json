@@ -1,0 +1,57 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "人员聚集",
+                "月": 10,
+                "日": 13,
+                "时间": 13,
+                "state": "正在处理"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30083739959565,
+                    32.27096419532616
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "电瓶车相撞",
+                "月": 10,
+                "日": 13,
+                "时间": 14,
+                "state": "位处理"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30304758930924,
+                    32.27543868610371
+                ],
+                "type": "Point"
+            },
+            "id": 1
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "霸凌",
+                "月": 10,
+                "日": 13,
+                "时间": 13,
+                "state": "已处理"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30560513599795,
+                    32.275996339970206
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

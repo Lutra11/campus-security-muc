@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "消防栓01",
+        "id": "qf001",
+        "检修时间": "2024-07-15",
+        "状态": "异常",
+        "网点": "丰台校区",
+        "type": "消防栓",
+        "count": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.10070620332449,
+          39.80650954371552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "消防栓02",
+        "id": "qf002",
+        "检修时间": "2024-02-15",
+        "状态": "异常",
+        "网点": "丰台校区",
+        "type": "消防栓",
+        "count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.09937529918908,
+          39.807823200237216
+        ]
+      }
+    }
+  ]
+}

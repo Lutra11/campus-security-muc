@@ -1,0 +1,50 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "人员溺水",
+                "time": "14:35",
+                "state": "未处理"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.2997255037721,
+                    32.27245694406524
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "交通事故",
+                "time": "15:41",
+                "state": "未处理"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30366234441152,
+                    32.27551574843268
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "突发疾病",
+                "time": "14:55",
+                "state": "正在处理"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30596299309423,
+                    32.27674317079382
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

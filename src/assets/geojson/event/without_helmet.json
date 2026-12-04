@@ -1,0 +1,65 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "骑行未带头盔",
+                "time": "14:15:56",
+                "img":"./static/pic/未带头盔.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30921827484246,
+                    32.27889427424135
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "骑行未带头盔",
+                "time": "14:14:13",
+                "img":"./static/pic/未带头盔2.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30714171036789,
+                    32.27786236286778
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "骑行未带头盔",
+                "time": "14:30:26",
+                "img":"./static/pic/未带头盔.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30102222029006,
+                    32.27265216887845
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "骑行未带头盔",
+                "time": "14:25:34",
+                "img":"./static/pic/未带头盔2.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30237878285976,
+                    32.27542439084381
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

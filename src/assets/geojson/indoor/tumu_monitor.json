@@ -1,0 +1,213 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3113020171524,
+                    32.279243628651884
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31147909596717,
+                    32.27927079543791
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31107972519567,
+                    32.279231604511125
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31150117329793,
+                    32.279508922206986
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31148131971594,
+                    32.27935712719797
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31148971265435,
+                    32.27944531838759
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31134744082595,
+                    32.27934605422618
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3111811214876,
+                    32.2793610270616
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31107920722911,
+                    32.2793610270616
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31140237719268,
+                    32.27930025740915
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31117031448952,
+                    32.27925635283151
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31127329474697,
+                    32.27936147529101
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3113984714426,
+                    32.27941664258806
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3113891498009,
+                    32.279596496531965
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31139314480566,
+                    32.279534574179294
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "监控"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3115068682946,
+                    32.27962956636067
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+server:
+  port: 8102
+
+spring:
+  application:
+    name: campus-security-backend-reference
+  security:
+    demo-login:
+      username: ${CAMPUS_SECURITY_DEMO_USERNAME}
+      password: ${CAMPUS_SECURITY_DEMO_PASSWORD}
+      token: ${CAMPUS_SECURITY_DEMO_TOKEN}
+
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+logging:
+  level:
+    com.campus.security: info

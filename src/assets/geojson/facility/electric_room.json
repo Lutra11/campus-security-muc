@@ -1,0 +1,61 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "配电房",
+                "name": "西区教学楼配电房"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3014239923155,
+                    32.27147736704826
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "配电房",
+                "name": "东区宿舍楼配电房"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30661947992587,
+                    32.27603300183593
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "配电房",
+                "name": "西区宿舍楼配电房"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30204770702301,
+                    32.276579716772716
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "配电房",
+                "name": "东区教学楼配电房"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31075873888238,
+                    32.27992503654957
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

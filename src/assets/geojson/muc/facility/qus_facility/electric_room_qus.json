@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "配电房01",
+        "id": "qe001",
+        "检修时间": "2024-08-15",
+        "状态": "异常",
+        "网点": "丰台校区",
+        "type": "配电房",
+        "count": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.10022133754413,
+          39.80639167468796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "配电房02",
+        "id": "qe002",
+        "检修时间": "2024-03-15",
+        "状态": "异常",
+        "网点": "丰台校区",
+        "type": "配电房",
+        "count": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.10392855121613,
+          39.80853566186258
+        ]
+      }
+    }
+  ]
+}

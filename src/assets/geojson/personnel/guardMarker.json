@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "张大伟",
+        "type": "保安"
+      },
+      "geometry": {
+        "coordinates": [
+          118.31137316380762,
+          32.27870724063095
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "李思年",
+        "type": "保安"
+      },
+      "geometry": {
+        "coordinates": [
+          118.3093340183346,
+          32.27897509955288
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "王建国",
+        "type": "保安"
+      },
+      "geometry": {
+        "coordinates": [
+          118.30957754472956,
+          32.27756559103186
+        ],
+        "type": "Point"
+      },
+      "id": 2
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "赵强",
+        "type": "保安"
+      },
+      "geometry": {
+        "coordinates": [
+          118.30610941372146,
+          32.27642235118847
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "刘明",
+        "type": "保安"
+      },
+      "geometry": {
+        "coordinates": [
+          118.30088908241618,
+          32.27124856877788
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "孙钱夫",
+        "type": "保安"
+      },
+      "geometry": {
+        "coordinates": [
+          118.30202583980201,
+          32.273702664401554
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "赵家乐",
+        "type": "保安"
+      },
+      "geometry": {
+        "coordinates": [
+          118.30245422231542,
+          32.276364718906194
+        ],
+        "type": "Point"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "刘东",
+        "type": "保安"
+      },
+      "geometry": {
+        "coordinates": [
+          118.30699119465203,
+          32.278602644927915
+        ],
+        "type": "Point"
+      }
+    }
+  ]
+}

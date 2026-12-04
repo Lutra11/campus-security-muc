@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "北门",
+        "type": "校门"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.10176904,
+          39.80759602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "南门",
+        "type": "校门"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.10648258333333,
+          39.80583815
+        ]
+      }
+    }
+  ]
+}

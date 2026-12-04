@@ -1,0 +1,630 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.24MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31090513320447,
+                    32.27834810444922
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31083752862213,
+                    32.278752979258954
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30945172027134,
+                    32.27894277593289
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.29MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31021528697659,
+                    32.279278249723816
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 2
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30792436284668,
+                    32.278787180325665
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30910100482981,
+                    32.27846751440744
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.20MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30951180948693,
+                    32.277659724707334
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30871579804563,
+                    32.2774433545537
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3094842233703,
+                    32.27697048844493
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.20MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30745976778223,
+                    32.276498720328306
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30647364230077,
+                    32.274889376366374
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30563373023006,
+                    32.27554205946855
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3062520328105,
+                    32.27734267312184
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.20MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30603820307192,
+                    32.276638243457256
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30591467858517,
+                    32.276166009779274
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30222564667474,
+                    32.2765643356872
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 2
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30224218464048,
+                    32.27691074748503
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30223422031264,
+                    32.27726456227735
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30203105257664,
+                    32.27619521196972
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 3
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30287199148262,
+                    32.27547808451111
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30268580949036,
+                    32.27353226952066
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 4
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30281960759748,
+                    32.273876606910605
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.20MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30194612381189,
+                    32.273857666970315
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.20MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30153929537778,
+                    32.273085412761375
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.23MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30092161364348,
+                    32.27201549228609
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30109503672145,
+                    32.27168433078671
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.20MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30065591548646,
+                    32.27131469272807
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.20MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30084284664429,
+                    32.27088037456522
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30061320230226,
+                    32.27062138429412
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.20MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30012478150678,
+                    32.26995232719317
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.19MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30233528485297,
+                    32.2725128146045
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30252468468791,
+                    32.273065659646306
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.2994938340479,
+                    32.271604478632426
+                ],
+                "type": "Point"
+            },
+            "id": 32
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3007105678476,
+                    32.27651810622862
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.23MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30311362872214,
+                    32.276650916096045
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30486456776595,
+                    32.275839616146555
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.25MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30700391226316,
+                    32.279383169694
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.21MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30837841942662,
+                    32.27784481581152
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "消防栓",
+                "水压": "0.20MPa",
+                "检修时间": "2023年10月2",
+                "损坏次数": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30995300296917,
+                    32.279811650274425
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

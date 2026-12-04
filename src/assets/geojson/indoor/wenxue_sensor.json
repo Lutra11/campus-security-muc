@@ -1,0 +1,135 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "传感器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30886768457037,
+                    32.27957531528487
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "传感器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3088612071108,
+                    32.279486507471574
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "传感器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30891861734511,
+                    32.279442041281314
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "传感器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30912563795107,
+                    32.27958158643793
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "传感器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3093387808031,
+                    32.27959843065368
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "传感器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30925736983386,
+                    32.27946980703406
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "传感器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30922342589145,
+                    32.27952767060982
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "传感器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3096744180587,
+                    32.27967562643764
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "传感器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30968694880136,
+                    32.279602687511584
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "传感器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30967638358214,
+                    32.279527172138685
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

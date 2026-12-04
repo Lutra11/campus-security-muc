@@ -1,0 +1,327 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "西区食堂",
+                "count": 30
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30286965874353,
+                    32.2757524366165
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "西区超市",
+                "count": 5
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30297894043463,
+                    32.27621346614504
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "校医院",
+                "count": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30281866922792,
+                    32.276301573840485
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "东区食堂",
+                "count": 5
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3059938005299,
+                    32.27717126807046
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "东区超市",
+                "count": 3
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3072861966096,
+                    32.276586031994455
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍2A",
+                "count": 1
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30603656186952,
+                    32.276795211156895
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍1号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30663058322381,
+                    32.27668114652009
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍2号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3058299551194,
+                    32.27634266855108
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍3号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3059054942434,
+                    32.27601058698396
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍4号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30668785589683,
+                    32.276282352631696
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍6号楼",
+                "count": 3
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30551038316037,
+                    32.27559243445367
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍8号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30555150961374,
+                    32.27531226224259
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍5号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3059462888956,
+                    32.27566675731303
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍7号楼",
+                "count": 20
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3060856348547,
+                    32.275300361175994
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "教师宿舍1号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30617106722252,
+                    32.27495269403852
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "教师宿舍2号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30627979293723,
+                    32.27465811395655
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "教师宿舍3号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30639747588924,
+                    32.274274794378215
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍14号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30164815050864,
+                    32.27734759543051
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍15号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3022055297215,
+                    32.277185187231694
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍10号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3029059876041,
+                    32.27691251180454
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍9号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30289516213787,
+                    32.27649825787405
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍12号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30211202202679,
+                    32.27634402285635
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "学生宿舍11号楼",
+                "count": 0
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30217767081325,
+                    32.27598461009708
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

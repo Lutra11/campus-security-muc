@@ -1,0 +1,80 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "地信楼机房",
+                "postion": "地信楼四楼",
+                "property": "机房电脑"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30159125552183,
+                    32.27166922345286
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "行政楼档案室",
+                "postion": "行政楼四楼",
+                "property": "档案"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30152787191048,
+                    32.27205633802269
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "校主服务器",
+                "postion": "信息楼五楼",
+                "property": "服务器"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3002822610502,
+                    32.27112793221423
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "校档案室",
+                "postion": "图书馆五楼",
+                "property": "档案"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30874653729268,
+                    32.278275964036766
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "土木楼实验室",
+                "postion": "土木楼六楼",
+                "property": "实验设备"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31120751786597,
+                    32.27927971255603
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

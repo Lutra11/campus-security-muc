@@ -1,0 +1,624 @@
+{
+  "campus": {
+    "name": "中央民族大学丰台校区",
+    "center": {
+      "lon": 116.10487280000001,
+      "lat": 39.80859885
+    },
+    "bbox": {
+      "minLon": 116.0988298,
+      "minLat": 39.8049766,
+      "maxLon": 116.1109158,
+      "maxLat": 39.8122211
+    }
+  },
+  "fly_to_presets": {
+    "前门": {
+      "lon": 116.10648258333333,
+      "lat": 39.80503815,
+      "height": 90
+    },
+    "后门": {
+      "lon": 116.10176904,
+      "lat": 39.808396019999996,
+      "height": 90
+    },
+    "风雨操场": {
+      "lon": 116.10422573333332,
+      "lat": 39.806025044444446,
+      "height": 80
+    },
+    "新图书馆": {
+      "lon": 116.10566934,
+      "lat": 39.81028986,
+      "height": 80
+    },
+    "东区排球场": {
+      "lon": 116.10729,
+      "lat": 39.80859885,
+      "height": 100
+    },
+    "东区篮球场": {
+      "lon": 116.10729,
+      "lat": 39.80859885,
+      "height": 100
+    },
+    "西区教学楼": {
+      "lon": 116.10759058695649,
+      "lat": 39.808892156521736,
+      "height": 80
+    },
+    "西区宿舍": {
+      "lon": 116.09986583749999,
+      "lat": 39.8092942,
+      "height": 80
+    },
+    "西区操场": {
+      "lon": 116.10212456,
+      "lat": 39.80657316,
+      "height": 120
+    },
+    "东区俯视": {
+      "lon": 116.10729,
+      "lat": 39.80859885,
+      "height": 700
+    },
+    "西区俯视": {
+      "lon": 116.1024556,
+      "lat": 39.80859885,
+      "height": 700
+    }
+  },
+  "tilesets": {
+    "b975757960": {
+      "id": 90000,
+      "tileset": null,
+      "region": "西区",
+      "name": "1号宿舍楼",
+      "director": "刘晓梅",
+      "start_final": "6:00-23:30",
+      "gurad": "马永强",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b975757961": {
+      "id": 90001,
+      "tileset": null,
+      "region": "西区",
+      "name": "5号宿舍楼",
+      "director": "张建国",
+      "start_final": "6:00-23:30",
+      "gurad": "韩立新",
+      "notes": "重点防火单位，配置烟感报警装置。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b975757962": {
+      "id": 90002,
+      "tileset": null,
+      "region": "西区",
+      "name": "3号宿舍楼",
+      "director": "吴建军",
+      "start_final": "6:00-23:30",
+      "gurad": "马永强",
+      "notes": "夜间实行封闭管理，值班人员在岗。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b975757963": {
+      "id": 90003,
+      "tileset": null,
+      "region": "西区",
+      "name": "2号宿舍楼",
+      "director": "吴建军",
+      "start_final": "6:00-23:30",
+      "gurad": "朱洪斌",
+      "notes": "重点防火单位，配置烟感报警装置。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b975757964": {
+      "id": 90004,
+      "tileset": null,
+      "region": "西区",
+      "name": "4号宿舍楼",
+      "director": "李志强",
+      "start_final": "6:00-23:30",
+      "gurad": "秦保安",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b975757967": {
+      "id": 90005,
+      "tileset": null,
+      "region": "东区",
+      "name": "校区建筑06",
+      "director": "郑丽娟",
+      "start_final": "7:00-22:00",
+      "gurad": "朱洪斌",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b975757968": {
+      "id": 90006,
+      "tileset": null,
+      "region": "东区",
+      "name": "智慧中心",
+      "director": "张建国",
+      "start_final": "7:00-22:00",
+      "gurad": "韩立新",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b975757969": {
+      "id": 90007,
+      "tileset": null,
+      "region": "东区",
+      "name": "综合楼",
+      "director": "郑丽娟",
+      "start_final": "7:00-22:00",
+      "gurad": "蒋守成",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b975757970": {
+      "id": 90008,
+      "tileset": null,
+      "region": "东区",
+      "name": "日新楼",
+      "director": "郑丽娟",
+      "start_final": "7:00-22:00",
+      "gurad": "何国栋",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b975757971": {
+      "id": 90009,
+      "tileset": null,
+      "region": "东区",
+      "name": "明德楼",
+      "director": "张建国",
+      "start_final": "7:00-22:00",
+      "gurad": "秦保安",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1017812078": {
+      "id": 90010,
+      "tileset": null,
+      "region": "西区",
+      "name": "中央民族大学医院（丰台门诊）",
+      "director": "赵文静",
+      "start_final": "8:00-17:00",
+      "gurad": "秦保安",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1017812079": {
+      "id": 90011,
+      "tileset": null,
+      "region": "西区",
+      "name": "看台12",
+      "director": "李志强",
+      "start_final": "7:00-22:00",
+      "gurad": "沈卫东",
+      "notes": "楼内设有安全巡查台账，每日两次巡检。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035322830": {
+      "id": 90012,
+      "tileset": null,
+      "region": "西区",
+      "name": "运动中心",
+      "director": "陈国华",
+      "start_final": "7:00-22:00",
+      "gurad": "杨守正",
+      "notes": "夜间实行封闭管理，值班人员在岗。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035322831": {
+      "id": 90013,
+      "tileset": null,
+      "region": "西区",
+      "name": "学生活动中心",
+      "director": "刘晓梅",
+      "start_final": "7:00-22:00",
+      "gurad": "秦保安",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035322832": {
+      "id": 90014,
+      "tileset": null,
+      "region": "东区",
+      "name": "崇理楼",
+      "director": "刘晓梅",
+      "start_final": "7:00-22:00",
+      "gurad": "冯国庆",
+      "notes": "夜间实行封闭管理，值班人员在岗。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035327147": {
+      "id": 90015,
+      "tileset": null,
+      "region": "西区",
+      "name": "物流中心",
+      "director": "周淑芬",
+      "start_final": "7:00-22:00",
+      "gurad": "马永强",
+      "notes": "楼内设有安全巡查台账，每日两次巡检。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035327148": {
+      "id": 90016,
+      "tileset": null,
+      "region": "西区",
+      "name": "健康驿站",
+      "director": "李志强",
+      "start_final": "7:00-22:00",
+      "gurad": "杨守正",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035355736": {
+      "id": 90017,
+      "tileset": null,
+      "region": "东区",
+      "name": "校区设施",
+      "director": "吴建军",
+      "start_final": "7:00-22:00",
+      "gurad": "马永强",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035359159": {
+      "id": 90018,
+      "tileset": null,
+      "region": "西区",
+      "name": "锅炉设备",
+      "director": "郑丽娟",
+      "start_final": "7:00-22:00",
+      "gurad": "杨守正",
+      "notes": "楼内设有安全巡查台账，每日两次巡检。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035359160": {
+      "id": 90019,
+      "tileset": null,
+      "region": "西区",
+      "name": "校区建筑20",
+      "director": "孙明礼",
+      "start_final": "7:00-22:00",
+      "gurad": "蒋守成",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035359161": {
+      "id": 90020,
+      "tileset": null,
+      "region": "西区",
+      "name": "校区建筑21",
+      "director": "吴建军",
+      "start_final": "7:00-22:00",
+      "gurad": "秦保安",
+      "notes": "重点防火单位，配置烟感报警装置。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035359162": {
+      "id": 90021,
+      "tileset": null,
+      "region": "西区",
+      "name": "校区建筑22",
+      "director": "张建国",
+      "start_final": "7:00-22:00",
+      "gurad": "韩立新",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035359163": {
+      "id": 90022,
+      "tileset": null,
+      "region": "西区",
+      "name": "7号宿舍楼",
+      "director": "刘晓梅",
+      "start_final": "6:00-23:30",
+      "gurad": "朱洪斌",
+      "notes": "重点防火单位，配置烟感报警装置。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035359164": {
+      "id": 90023,
+      "tileset": null,
+      "region": "西区",
+      "name": "6号宿舍楼",
+      "director": "郑丽娟",
+      "start_final": "6:00-23:30",
+      "gurad": "马永强",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035359165": {
+      "id": 90024,
+      "tileset": null,
+      "region": "西区",
+      "name": "8号宿舍楼",
+      "director": "吴建军",
+      "start_final": "6:00-23:30",
+      "gurad": "杨守正",
+      "notes": "楼内设有安全巡查台账，每日两次巡检。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035359170": {
+      "id": 90025,
+      "tileset": null,
+      "region": "东区",
+      "name": "生物与环境教学楼",
+      "director": "赵文静",
+      "start_final": "7:00-22:00",
+      "gurad": "蒋守成",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035359171": {
+      "id": 90026,
+      "tileset": null,
+      "region": "东区",
+      "name": "致远楼",
+      "director": "刘晓梅",
+      "start_final": "7:00-22:00",
+      "gurad": "蒋守成",
+      "notes": "楼内设有安全巡查台账，每日两次巡检。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035359172": {
+      "id": 90027,
+      "tileset": null,
+      "region": "东区",
+      "name": "博文楼",
+      "director": "赵文静",
+      "start_final": "7:00-22:00",
+      "gurad": "马永强",
+      "notes": "夜间实行封闭管理，值班人员在岗。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035899455": {
+      "id": 90028,
+      "tileset": null,
+      "region": "东区",
+      "name": "校区建筑29",
+      "director": "孙明礼",
+      "start_final": "7:00-22:00",
+      "gurad": "马永强",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035899456": {
+      "id": 90029,
+      "tileset": null,
+      "region": "东区",
+      "name": "咖啡厅",
+      "director": "周淑芬",
+      "start_final": "10:00-21:00",
+      "gurad": "冯国庆",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1035906992": {
+      "id": 90030,
+      "tileset": null,
+      "region": "西区",
+      "name": "警务站",
+      "director": "郑丽娟",
+      "start_final": "7:00-22:00",
+      "gurad": "冯国庆",
+      "notes": "楼内设有安全巡查台账，每日两次巡检。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1036485825": {
+      "id": 90031,
+      "tileset": null,
+      "region": "东区",
+      "name": "值班室",
+      "director": "吴建军",
+      "start_final": "7:00-22:00",
+      "gurad": "朱洪斌",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1036485826": {
+      "id": 90032,
+      "tileset": null,
+      "region": "东区",
+      "name": "值班室",
+      "director": "周淑芬",
+      "start_final": "7:00-22:00",
+      "gurad": "马永强",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1038695971": {
+      "id": 90033,
+      "tileset": null,
+      "region": "西区",
+      "name": "校区建筑34",
+      "director": "赵文静",
+      "start_final": "7:00-22:00",
+      "gurad": "杨守正",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1038695972": {
+      "id": 90034,
+      "tileset": null,
+      "region": "西区",
+      "name": "校区建筑35",
+      "director": "王雅静",
+      "start_final": "7:00-22:00",
+      "gurad": "何国栋",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1092810873": {
+      "id": 90035,
+      "tileset": null,
+      "region": "东区",
+      "name": "校区建筑36",
+      "director": "赵文静",
+      "start_final": "7:00-22:00",
+      "gurad": "朱洪斌",
+      "notes": "楼内设有安全巡查台账，每日两次巡检。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1150357854": {
+      "id": 90036,
+      "tileset": null,
+      "region": "西区",
+      "name": "商贸服务中心",
+      "director": "李志强",
+      "start_final": "10:00-21:00",
+      "gurad": "朱洪斌",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1182840966": {
+      "id": 90037,
+      "tileset": null,
+      "region": "西区",
+      "name": "女浴室",
+      "director": "王雅静",
+      "start_final": "10:00-21:00",
+      "gurad": "秦保安",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1182840967": {
+      "id": 90038,
+      "tileset": null,
+      "region": "东区",
+      "name": "信息工程教学楼",
+      "director": "赵文静",
+      "start_final": "7:00-22:00",
+      "gurad": "秦保安",
+      "notes": "楼内设有安全巡查台账，每日两次巡检。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1315655471": {
+      "id": 90039,
+      "tileset": null,
+      "region": "东区",
+      "name": "校区建筑40",
+      "director": "赵文静",
+      "start_final": "7:00-22:00",
+      "gurad": "何国栋",
+      "notes": "夜间实行封闭管理，值班人员在岗。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1315655472": {
+      "id": 90040,
+      "tileset": null,
+      "region": "东区",
+      "name": "校区建筑41",
+      "director": "周淑芬",
+      "start_final": "7:00-22:00",
+      "gurad": "何国栋",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1315655473": {
+      "id": 90041,
+      "tileset": null,
+      "region": "东区",
+      "name": "校区建筑42",
+      "director": "孙明礼",
+      "start_final": "7:00-22:00",
+      "gurad": "沈卫东",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1315655475": {
+      "id": 90042,
+      "tileset": null,
+      "region": "西区",
+      "name": "校区建筑43",
+      "director": "陈国华",
+      "start_final": "7:00-22:00",
+      "gurad": "朱洪斌",
+      "notes": "出入需刷卡，监控覆盖主要出入口。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1315655476": {
+      "id": 90043,
+      "tileset": null,
+      "region": "西区",
+      "name": "校区建筑44",
+      "director": "吴建军",
+      "start_final": "7:00-22:00",
+      "gurad": "沈卫东",
+      "notes": "夜间实行封闭管理，值班人员在岗。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1316835196": {
+      "id": 90044,
+      "tileset": null,
+      "region": "西区",
+      "name": "10号宿舍楼",
+      "director": "王雅静",
+      "start_final": "6:00-23:30",
+      "gurad": "朱洪斌",
+      "notes": "夜间实行封闭管理，值班人员在岗。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "b1316835197": {
+      "id": 90045,
+      "tileset": null,
+      "region": "西区",
+      "name": "9号宿舍楼",
+      "director": "吴建军",
+      "start_final": "6:00-23:30",
+      "gurad": "韩立新",
+      "notes": "定期开展消防演练，设备年检完成。",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "UnwalledGround": {
+      "id": 0,
+      "tileset": null,
+      "region": "地面",
+      "name": "校园地面",
+      "director": "-",
+      "start_final": "-",
+      "gurad": "-",
+      "notes": "-",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "Electric_pipes": {
+      "id": 99001,
+      "tileset": null,
+      "region": "管道",
+      "name": "电力管线",
+      "director": "-",
+      "start_final": "-",
+      "gurad": "-",
+      "notes": "电力管网",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "Water_pipes": {
+      "id": 99002,
+      "tileset": null,
+      "region": "管道",
+      "name": "供水管线",
+      "director": "-",
+      "start_final": "-",
+      "gurad": "-",
+      "notes": "供水管网",
+      "picture": "./static/建筑照片/待定.jpg"
+    },
+    "Sewage_pipes": {
+      "id": 99003,
+      "tileset": null,
+      "region": "管道",
+      "name": "排污管线",
+      "director": "-",
+      "start_final": "-",
+      "gurad": "-",
+      "notes": "排污管网",
+      "picture": "./static/建筑照片/待定.jpg"
+    }
+  }
+}

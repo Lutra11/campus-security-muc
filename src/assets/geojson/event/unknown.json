@@ -1,0 +1,125 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "临时人员",
+                "time":"12:15",
+                "img":"./static/pic/进校人员3.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30697359008605,
+                    32.27740658154285
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "临时人员",
+                "time":"9:15",
+                "img":"./static/pic/进校人员4.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3066646483976,
+                    32.27744063562473
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "临时人员",
+                "time":"13:15",
+                "img":"./static/pic/进校人员5.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30612223208664,
+                    32.279147383792434
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "临时人员",
+                "time":"14:16",
+                "img":"./static/pic/进校人员6.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30693009538601,
+                    32.27811162678037
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "临时人员",
+                "time":"16:15",
+                "img":"./static/pic/进校人员3.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3019894222191,
+                    32.272448052474786
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "临时人员",
+                "time":"13:45",
+                "img":"./static/pic/进校人员4.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30193158775472,
+                    32.27243934666757
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "校外车辆",
+                "time":"14:15",
+                "img":"./static/pic/进校车辆2.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30601544417038,
+                    32.27626621676235
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "type": "校外车辆",
+                "time":"15:36",
+                "img":"./static/pic/进校车辆1.jpg"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.3089339862945,
+                    32.27886973521245
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

@@ -1,0 +1,75 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "name": "地下车库摔倒",
+                "state": "未处理"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30185654275215,
+                    32.271694762380235
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "state": "未处理",
+                "name": "电梯口摔倒"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30172133077559,
+                    32.2721626819539
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "state": "未处理",
+                "name": "电梯内晕倒"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31080091930357,
+                    32.27926713011105
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "state": "未处理",
+                "name": "湖边落水"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.30810598392094,
+                    32.277554585535185
+                ],
+                "type": "Point"
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "state": "未处理",
+                "name": "门禁处摔倒"
+            },
+            "geometry": {
+                "coordinates": [
+                    118.31153677721744,
+                    32.278703800081516
+                ],
+                "type": "Point"
+            }
+        }
+    ]
+}

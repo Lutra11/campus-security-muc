@@ -1,0 +1,1061 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "id": 99,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.3013297559545,
+                    32.276028099946856
+                ]
+            },
+            "properties": {
+                "OBJECTID": 99,
+                "time": "1/3",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 100,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30124419142368,
+                    32.276116520057798
+                ]
+            },
+            "properties": {
+                "OBJECTID": 100,
+                "time": "2/6",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 101,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30138679987336,
+                    32.276100444232775
+                ]
+            },
+            "properties": {
+                "OBJECTID": 101,
+                "time": "3/8",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 102,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30105404772246,
+                    32.276237093211741
+                ]
+            },
+            "properties": {
+                "OBJECTID": 102,
+                "time": "4/16",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 103,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30474283750286,
+                    32.275754801153482
+                ]
+            },
+            "properties": {
+                "OBJECTID": 103,
+                "time": "4/22",
+                "type": "摔倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 104,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30460022905318,
+                    32.275738725264354
+                ]
+            },
+            "properties": {
+                "OBJECTID": 104,
+                "time": "5/6",
+                "type": "摔倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 105,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30457170754293,
+                    32.275577960899852
+                ]
+            },
+            "properties": {
+                "OBJECTID": 105,
+                "time": "6/12",
+                "type": "摔倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 106,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30809887513237,
+                    32.278704778076332
+                ]
+            },
+            "properties": {
+                "OBJECTID": 106,
+                "time": "3/11",
+                "type": "摔倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 107,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30787070215189,
+                    32.278712815758468
+                ]
+            },
+            "properties": {
+                "OBJECTID": 107,
+                "time": "2/23",
+                "type": "摔倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 108,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30711963421757,
+                    32.277724142097973
+                ]
+            },
+            "properties": {
+                "OBJECTID": 108,
+                "time": "4/25",
+                "type": "摔倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 109,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30994327002257,
+                    32.278905725991166
+                ]
+            },
+            "properties": {
+                "OBJECTID": 109,
+                "time": "3/12",
+                "type": "摔倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 110,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.31019996361501,
+                    32.277708066557857
+                ]
+            },
+            "properties": {
+                "OBJECTID": 110,
+                "time": "3/15",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 111,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30994327002257,
+                    32.277724142097973
+                ]
+            },
+            "properties": {
+                "OBJECTID": 111,
+                "time": "5/22",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 112,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30608335118055,
+                    32.276470199639697
+                ]
+            },
+            "properties": {
+                "OBJECTID": 112,
+                "time": "5/21",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 113,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30619743722161,
+                    32.276526466304468
+                ]
+            },
+            "properties": {
+                "OBJECTID": 113,
+                "time": "8/11",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 114,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30244209754999,
+                    32.272989613667434
+                ]
+            },
+            "properties": {
+                "OBJECTID": 114,
+                "time": "9/3",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 115,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30253716895147,
+                    32.273110190977235
+                ]
+            },
+            "properties": {
+                "OBJECTID": 115,
+                "time": "10/1",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 116,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30161497195552,
+                    32.272627883055208
+                ]
+            },
+            "properties": {
+                "OBJECTID": 116,
+                "time": "10/12",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 117,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.3002649514072,
+                    32.273311152044542
+                ]
+            },
+            "properties": {
+                "OBJECTID": 117,
+                "time": "9/28",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 118,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.3001318507265,
+                    32.273455843372872
+                ]
+            },
+            "properties": {
+                "OBJECTID": 118,
+                "time": "7/2",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 119,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30004628619569,
+                    32.273270959714793
+                ]
+            },
+            "properties": {
+                "OBJECTID": 119,
+                "time": "5/3",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 120,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30109207700167,
+                    32.274364179878951
+                ]
+            },
+            "properties": {
+                "OBJECTID": 120,
+                "time": "4/13",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 121,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30128222070294,
+                    32.274549061309202
+                ]
+            },
+            "properties": {
+                "OBJECTID": 121,
+                "time": "3/12",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 122,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30129172757357,
+                    32.274750019189341
+                ]
+            },
+            "properties": {
+                "OBJECTID": 122,
+                "time": "2/25",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 123,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30103503308283,
+                    32.271558756919354
+                ]
+            },
+            "properties": {
+                "OBJECTID": 123,
+                "time": "2/26",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 124,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30116813376353,
+                    32.271655220453148
+                ]
+            },
+            "properties": {
+                "OBJECTID": 124,
+                "time": "3/1",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 125,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30097799006226,
+                    32.271655220453148
+                ]
+            },
+            "properties": {
+                "OBJECTID": 125,
+                "time": "3/26",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 126,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30986721236243,
+                    32.279444266151955
+                ]
+            },
+            "properties": {
+                "OBJECTID": 126,
+                "time": "4/1",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 127,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30864078472585,
+                    32.279291545985281
+                ]
+            },
+            "properties": {
+                "OBJECTID": 127,
+                "time": "2/29",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 128,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30965805402158,
+                    32.279371925292288
+                ]
+            },
+            "properties": {
+                "OBJECTID": 128,
+                "time": "5/1",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 129,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30794675981204,
+                    32.278970029564093
+                ]
+            },
+            "properties": {
+                "OBJECTID": 129,
+                "time": "5/26",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 130,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30807986049274,
+                    32.279010219368921
+                ]
+            },
+            "properties": {
+                "OBJECTID": 130,
+                "time": "5/23",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 131,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30688195436643,
+                    32.278085853149705
+                ]
+            },
+            "properties": {
+                "OBJECTID": 131,
+                "time": "6/1",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 132,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30695801202657,
+                    32.27827072699526
+                ]
+            },
+            "properties": {
+                "OBJECTID": 132,
+                "time": "9/8",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 133,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30696751979556,
+                    32.278407372704898
+                ]
+            },
+            "properties": {
+                "OBJECTID": 133,
+                "time": "3/21",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 134,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30614990107173,
+                    32.278576170508877
+                ]
+            },
+            "properties": {
+                "OBJECTID": 134,
+                "time": "3/19",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 135,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.3070911127073,
+                    32.277081097004519
+                ]
+            },
+            "properties": {
+                "OBJECTID": 135,
+                "time": "4/6",
+                "type": "户外摔伤"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 136,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30706259119701,
+                    32.277225782320123
+                ]
+            },
+            "properties": {
+                "OBJECTID": 136,
+                "time": "7/1",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 137,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.3067773760943,
+                    32.277298124891438
+                ]
+            },
+            "properties": {
+                "OBJECTID": 137,
+                "time": "5/25",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 138,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30364951054699,
+                    32.276333551011859
+                ]
+            },
+            "properties": {
+                "OBJECTID": 138,
+                "time": "3/25",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 139,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30379211809834,
+                    32.276438047352627
+                ]
+            },
+            "properties": {
+                "OBJECTID": 139,
+                "time": "8/29",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 140,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30371606043815,
+                    32.276100444232775
+                ]
+            },
+            "properties": {
+                "OBJECTID": 140,
+                "time": "1/7",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 141,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30375408971742,
+                    32.276606848061675
+                ]
+            },
+            "properties": {
+                "OBJECTID": 141,
+                "time": "3/25",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 142,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30874536389626,
+                    32.276880144288128
+                ]
+            },
+            "properties": {
+                "OBJECTID": 142,
+                "time": "6/22",
+                "type": "滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 178,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30164062155185,
+                    32.271701107075287
+                ]
+            },
+            "properties": {
+                "OBJECTID": 178,
+                "time": "1/2",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 179,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30133163792505,
+                    32.270937439251789
+                ]
+            },
+            "properties": {
+                "OBJECTID": 179,
+                "time": "2/26",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 180,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30049975934439,
+                    32.271128357000144
+                ]
+            },
+            "properties": {
+                "OBJECTID": 180,
+                "time": "3/12",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 181,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.3004046870446,
+                    32.271620720971498
+                ]
+            },
+            "properties": {
+                "OBJECTID": 181,
+                "time": "3/16",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 182,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30114149422377,
+                    32.270927391097985
+                ]
+            },
+            "properties": {
+                "OBJECTID": 182,
+                "time": "4/1",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 183,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.3025319209936,
+                    32.276473884016276
+                ]
+            },
+            "properties": {
+                "OBJECTID": 183,
+                "time": "5/22",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 184,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30274583232064,
+                    32.276483931555731
+                ]
+            },
+            "properties": {
+                "OBJECTID": 184,
+                "time": "6/12",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 185,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30263887620795,
+                    32.276966218978082
+                ]
+            },
+            "properties": {
+                "OBJECTID": 185,
+                "time": "7/11",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 186,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30187830140297,
+                    32.276363359489395
+                ]
+            },
+            "properties": {
+                "OBJECTID": 186,
+                "time": "7/1",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 187,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30246061631959,
+                    32.273901639322432
+                ]
+            },
+            "properties": {
+                "OBJECTID": 187,
+                "time": "8/23",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 188,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30216351740398,
+                    32.273931783551774
+                ]
+            },
+            "properties": {
+                "OBJECTID": 188,
+                "time": "3/23",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 189,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30219916884266,
+                    32.273750919544618
+                ]
+            },
+            "properties": {
+                "OBJECTID": 189,
+                "time": "4/11",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 190,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30244873250669,
+                    32.273509767986937
+                ]
+            },
+            "properties": {
+                "OBJECTID": 190,
+                "time": "2/25",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 191,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30557422111178,
+                    32.276343263623112
+                ]
+            },
+            "properties": {
+                "OBJECTID": 191,
+                "time": "2/26",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 192,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30569306103737,
+                    32.276031784341399
+                ]
+            },
+            "properties": {
+                "OBJECTID": 192,
+                "time": "4/8",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 193,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30545538118623,
+                    32.275921259275904
+                ]
+            },
+            "properties": {
+                "OBJECTID": 193,
+                "time": "5/3",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 194,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30616842073964,
+                    32.275750447615209
+                ]
+            },
+            "properties": {
+                "OBJECTID": 194,
+                "time": "7/12",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 195,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30644175202943,
+                    32.2753485358419
+                ]
+            },
+            "properties": {
+                "OBJECTID": 195,
+                "time": "6/9",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 196,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30525335367211,
+                    32.275248057620374
+                ]
+            },
+            "properties": {
+                "OBJECTID": 196,
+                "time": "5/23",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 197,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30717855920864,
+                    32.276333216068018
+                ]
+            },
+            "properties": {
+                "OBJECTID": 197,
+                "time": "6/11",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 198,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30681015561902,
+                    32.276725075207658
+                ]
+            },
+            "properties": {
+                "OBJECTID": 198,
+                "time": "7/29",
+                "type": "室内滑倒"
+            }
+        },
+        {
+            "type": "Feature",
+            "id": 199,
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    118.30709537162006,
+                    32.276694932665983
+                ]
+            },
+            "properties": {
+                "OBJECTID": 199,
+                "time": "10/2",
+                "type": "室内滑倒"
+            }
+        }
+    ]
+}

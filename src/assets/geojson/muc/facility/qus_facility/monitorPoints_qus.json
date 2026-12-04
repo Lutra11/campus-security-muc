@@ -1,0 +1,62 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "监控01",
+        "id": "qm001",
+        "检修时间": "2024-06-15",
+        "状态": "异常",
+        "网点": "丰台校区",
+        "type": "监控",
+        "count": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.10548960407606,
+          39.808612426425725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "监控02",
+        "id": "qm002",
+        "检修时间": "2024-03-15",
+        "状态": "异常",
+        "网点": "丰台校区",
+        "type": "监控",
+        "count": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.10575897746297,
+          39.80706438890768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "监控03",
+        "id": "qm003",
+        "检修时间": "2024-02-15",
+        "状态": "异常",
+        "网点": "丰台校区",
+        "type": "监控",
+        "count": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.10391963006639,
+          39.808531858542956
+        ]
+      }
+    }
+  ]
+}
