@@ -1,0 +1,39 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      # 仓库不含 .env(已gitignore) — 构建天然无 Mapbox token, 3D 场景走 three.js 不需要它
+      - name: Build
+        run: npm run build
+
+      - name: Merge on-demand assets back into dist
+        run: |
+          cp -r deploy-assets/geojson dist/
+          if [ -d deploy-assets/media ]; then cp -r deploy-assets/media dist/; fi
+
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          commit_message: "deploy: ${{ github.sha }}"
